@@ -78,7 +78,7 @@ FireSOSS/
 │   ├── actions_helper.dart  Calls, SMS and maps
 │   ├── models.dart          Contact, event and station models
 │   └── storage.dart         Local persistence
-├── test/                    Storage, SOS and station search tests
+├── test/                    Storage, navigation, SOS, history and station tests
 └── pubspec.yaml             Flutter dependencies
 ```
 
@@ -93,7 +93,7 @@ flutter pub get
 flutter run
 ```
 
-OpenStreetMap works without a Google API key. To explore the SOS flow, use an emulator with a simulated location. Tap **SOS** and select **ยกเลิก** to cancel, or **ยืนยันแจ้งเหตุ** to record an event. Review the draft without sending it.
+OpenStreetMap works without a Google API key. Follow the [Android demo guide (ภาษาไทย)](Docs/demo.md) to try the SOS flow, preview an SMS draft and review the saved event using a simulated location.
 
 ### Checks and Android build
 
