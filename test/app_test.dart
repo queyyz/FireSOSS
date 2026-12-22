@@ -21,6 +21,30 @@ void main() {
     expect(store.contacts, isEmpty);
   });
 
+  test('Clearing SOS history keeps saved Thai contacts intact', () async {
+    await store.addContact('ผู้ติดต่อทดสอบ', '000');
+    await store.addLog();
+    await store.clearLogs();
+    await store.load();
+
+    expect(store.logs, isEmpty);
+    expect(store.contacts.single.name, 'ผู้ติดต่อทดสอบ');
+    expect(store.contacts.single.phone, '000');
+  });
+
+  test('Unreadable contacts do not hide valid history entries', () async {
+    SharedPreferences.setMockInitialValues({
+      'contacts': 'invalid JSON',
+      'logs': '[{"id":1,"timestamp":42,"lat":0,"lng":0}]',
+    });
+    await store.load();
+
+    expect(store.contacts, isEmpty);
+    expect(store.logs.single.timestamp, 42);
+    expect(store.logs.single.lat, 0);
+    expect(store.logs.single.lng, 0);
+  });
+
   test('History preserves missing coordinates and clears locally', () async {
     await store.addLog(lat: 1.5, lng: 2.5);
     await store.addLog();
