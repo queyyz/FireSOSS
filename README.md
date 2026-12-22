@@ -8,7 +8,7 @@ Android · Flutter 3.44.4 · Dart 3.12 · Material 3 · **v1.0.0 prototype**
 
 FireSOSS is a Thai-language Android prototype for moments when describing a location over the phone is difficult. After the user confirms an SOS, the app requests their position and records the event on the device. The user can then choose a contact and review a Thai SMS draft with a Google Maps link before sending it.
 
-FireSOSS เป็นแอปต้นแบบสำหรับ Android ที่ช่วยเตรียมข้อความขอความช่วยเหลือพร้อมพิกัด ค้นหาสถานีดับเพลิงใกล้เคียง และเปิดดูตำแหน่งที่เคยกด SOS ย้อนหลังได้
+FireSOSS เป็นแอปต้นแบบสำหรับ Android ที่ช่วยเตรียมข้อความขอความช่วยเหลือพร้อมพิกัด ค้นหาสถานีดับเพลิงใกล้เคียง และเปิดดูตำแหน่งที่เคยกด SOS ย้อนหลังได้!
 
 > [!IMPORTANT]
 > **For demonstration only.** Confirming SOS saves a local entry. It does not notify emergency services or send a message. The SOS call button is disabled by default.
