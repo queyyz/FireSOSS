@@ -1,4 +1,4 @@
-# FireSOSS
+# FireSOSS!
 
 **Share a location by SMS, find nearby fire stations and review past SOS events.**
 
